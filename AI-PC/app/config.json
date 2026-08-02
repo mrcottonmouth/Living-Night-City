@@ -1,0 +1,10 @@
+{
+  "host": "0.0.0.0",
+  "port": 8770,
+  "model": "models/kokoro-v1.0.onnx",
+  "execution_provider": "CUDAExecutionProvider",
+  "voices": "models/voices-v1.0.bin",
+  "default_voice": "af_heart",
+  "default_speed": 1.05,
+  "language": "en-us"
+}

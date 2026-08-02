@@ -1,0 +1,4 @@
+kokoro-onnx
+soundfile
+onnxruntime-gpu[cuda,cudnn]
+numpy<2.0

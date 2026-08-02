@@ -1,0 +1,6 @@
+Living Night City 0.8.0
+Mod: 0.0.21
+Dialogue server: 0.7.2
+Speech service: 0.2.0
+Kokoro service: 0.2.0
+Ollama model: qwen3.5:4b
