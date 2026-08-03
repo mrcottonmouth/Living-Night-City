@@ -84,3 +84,15 @@ Version 0.8.0 was verified on August 1, 2026 with Cyberpunk 2077 on a gaming PC
 and an RTX 3060 Ti AI PC. The production test completed NPC selection,
 Ollama dialogue generation, persistent memory, Kokoro GPU synthesis, Audioware
 playback, eye contact, randomized expressions, and push-to-talk speech input.
+
+## Development acknowledgment
+
+Living Night City was developed as a human-directed, AI-implemented project.
+Mr. Cottonmouth originated the concept, established the creative direction,
+made the design decisions, supplied the test environment, and performed the
+iterative in-game testing. OpenAI Codex, powered primarily by GPT-5, produced
+the implementation, integration scripts, packaging, troubleshooting changes,
+and project documentation through that collaborative development process.
+
+The project is shared in part as a demonstration of what sustained cooperation
+between a person and an AI coding agent can accomplish.
